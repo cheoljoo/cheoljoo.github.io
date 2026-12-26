@@ -1,0 +1,15 @@
+#!/bin/sh
+# 키나 토큰이 든 커밋을 막는다. 저장소를 새로 clone 하면 한 번 실행: git config core.hooksPath .githooks
+files=$(git diff --cached --name-only --diff-filter=ACMR | grep -iE '(\.key|\.pem|(^|/)\.env(\..*)?|credentials[^/]*\.json|secret[^/]*)$')
+if [ -n "$files" ]; then
+    echo "커밋 중단: 비밀 파일로 보입니다." >&2
+    echo "$files" >&2
+    exit 1
+fi
+pattern='AIza[0-9A-Za-z_-]{35}|gh[pousr]_[0-9A-Za-z]{36}|github_pat_[0-9A-Za-z_]{60,}|sk-(ant|proj)-[0-9A-Za-z_-]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY'
+found=$(git diff --cached -U0 --no-color --diff-filter=ACMR | grep '^+' | grep -cE -e "$pattern")
+if [ "$found" != "0" ]; then
+    echo "커밋 중단: 추가한 내용에 키나 토큰으로 보이는 문자열이 있습니다. (${found}줄)" >&2
+    exit 1
+fi
+exit 0

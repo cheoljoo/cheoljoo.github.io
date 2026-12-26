@@ -186,6 +186,8 @@ exclude:
   - package.json
   - Rakefile
   - README
+  - README.md
+  - scripts
   - tmp
   - /docs # ignore Minimal Mistakes /docs
   - /test # ignore Minimal Mistakes /test

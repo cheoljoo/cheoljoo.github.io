@@ -1,0 +1,10 @@
+# 비밀 값: 커밋 금지
+*.key
+*.pem
+.env
+.env.*
+*credentials*.json
+*secret*
+
+# 로컬 산출물
+*.log

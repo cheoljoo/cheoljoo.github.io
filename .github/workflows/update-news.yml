@@ -1,0 +1,32 @@
+name: Update news
+
+on:
+  schedule:
+    - cron: "17 22 * * *"   # UTC 22:17 = 한국 시간 07:17
+  workflow_dispatch:
+
+permissions:
+  contents: write   # 갱신한 데이터 commit
+  pages: write      # Pages 빌드 요청
+
+concurrency:
+  group: update-news
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/update_news.py
+      - name: Commit, push, and rebuild Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add _data/news.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update news data"
+          git push
+          # GITHUB_TOKEN 으로 한 push 는 Pages 빌드를 시작하지 않으므로 직접 요청한다.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

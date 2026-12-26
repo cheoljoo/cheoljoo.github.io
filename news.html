@@ -1,0 +1,23 @@
+---
+layout: archive
+title: "Tech News"
+permalink: /news/
+author_profile: false
+---
+<p>매일 아침 자동으로 갱신됩니다. 제목을 누르면 원문으로 이동합니다.</p>
+
+{% assign days = site.data.news | group_by: "date" %}
+{% for day in days %}
+  <h2>{{ day.name }}</h2>
+  <ul>
+  {% for item in day.items %}
+    <li>
+      <a href="{{ item.url | escape }}" target="_blank" rel="noopener">{{ item.title | escape }}</a>
+      <small>— {{ item.source | escape }}</small>
+      {% if item.excerpt != "" %}<br><small>{{ item.excerpt | escape }}</small>{% endif %}
+    </li>
+  {% endfor %}
+  </ul>
+{% else %}
+  <p>아직 수집된 뉴스가 없습니다.</p>
+{% endfor %}

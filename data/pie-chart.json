@@ -1,9 +1,0 @@
----
-layout: none
----
-[{% for chart in site.data.2019-04 %}
-  {
-    "age": "{{ chart.age }}",
-    "population": "{{ chart.population }}"
-  }{% if forloop.last == false %},{% endif %}
-{% endfor %}]
