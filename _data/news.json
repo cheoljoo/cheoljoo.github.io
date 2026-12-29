@@ -1,5 +1,205 @@
 [
  {
+  "date": "2026-12-29",
+  "published": "2026-12-29T11:51:38+09:00",
+  "source": "Engadget",
+  "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
+  "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+  "excerpt": "The US Defense Department has removed CXMT from the list of companies with ties to the Chinese military. Apple is reportedly looking to use its memory chips."
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T11:05:00+09:00",
+  "source": "TechRadar",
+  "title": "AI is now helping spot fraud created by AI — including research from the lab of a Nobel Prize winner",
+  "url": "https://www.techradar.com/pro/ai-is-now-helping-spot-fraud-created-by-ai-including-research-from-the-lab-of-a-nobel-prize-winner",
+  "excerpt": "A one-person startup has flagged 500 published studies, but nobody has yet shown who, or what, made up the numbers."
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T10:30:00+09:00",
+  "source": "Engadget",
+  "title": "Here's how much a cell phone plan cost in 2016 vs 2026",
+  "url": "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026/",
+  "excerpt": "While almost everything else seems to skyrocket in price, the price of a cell phone plan has actually gone down over the last 10 years."
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T10:05:00+09:00",
+  "source": "TechRadar",
+  "title": "Developer turns a $20 microcontroller board into a 4G base station for an iPhone — just don't expect more than dial-up speeds",
+  "url": "https://www.techradar.com/pro/developer-turns-a-usd20-microcontroller-board-into-a-4g-base-station-for-an-iphone-just-dont-expect-more-than-dial-up-speeds",
+  "excerpt": "ChipCell squeezes an LTE cell onto one ESP32-S31, but it comes with significant limitations in tow."
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T10:00:00+09:00",
+  "source": "TechRadar",
+  "title": "Brains of study participants adapted to a robotic thumb in just a week",
+  "url": "https://www.techradar.com/science/robotics/embracing-our-inner-robots-the-brains-of-study-participants-adapted-to-a-robotic-third-thumb-after-just-a-week-and-could-detect-textures-through-it",
+  "excerpt": "Participants in a new study adjusted impressively quickly to having a third thumb attached to their palms."
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T09:30:00+09:00",
+  "source": "Engadget",
+  "title": "What actually happens when an EV runs out of battery power while you're driving?",
+  "url": "https://www.engadget.com/2354127/ev-runs-out-of-battery-power-while-driving-what-happens/",
+  "excerpt": "Running out of juice in an EV is a very different can of worms than doing so in a gas car. Here's what actually happens when that battery reaches 0 percent."
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T09:10:00+09:00",
+  "source": "TechRadar",
+  "title": "A Ukrainian robot was able to take down a Russian drone with a net gun",
+  "url": "https://www.techradar.com/pro/a-ukrainian-robot-was-able-to-take-down-a-russian-drone-with-a-net-gun",
+  "excerpt": "A Ukrainian ground robot intercepts a Russian fiber-optic drone using a net launcher as Kyiv expands robotic operations and aerial defenses."
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T09:00:00+09:00",
+  "source": "TechRadar",
+  "title": "Quordle hints and answers for Tuesday, December 29 (game #1800)",
+  "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-29-december-2026",
+  "excerpt": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions."
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T09:00:00+09:00",
+  "source": "Engadget",
+  "title": "What causes your phone to get hot while charging and when should you be worried?",
+  "url": "https://www.engadget.com/2354132/causes-phone-hot-while-charging/",
+  "excerpt": "Smartphone batteries do some surprising physics once plugged in. Find out why warmth builds, which red flags matter, plus ways of cooling things off."
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T08:30:00+09:00",
+  "source": "Engadget",
+  "title": "What is Sleep Mode on your Fitbit and when should you use it?",
+  "url": "https://www.engadget.com/2354134/what-is-sleep-mode-on-fitbit/",
+  "excerpt": "Keep your screen dim when you toss and turn."
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T07:30:28+09:00",
+  "source": "TechCrunch",
+  "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+  "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+  "excerpt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T06:27:00+09:00",
+  "source": "TechCrunch",
+  "title": "Can a word-guessing game keep AI under control?",
+  "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T06:24:37+09:00",
+  "source": "TechCrunch",
+  "title": "Megaspeed now faces criminal charges in Singapore",
+  "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+  "excerpt": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S.…"
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T06:06:04+09:00",
+  "source": "Ars Technica",
+  "title": "Trump's attempts to prop up coal aren't working",
+  "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+  "excerpt": "Coal is down over 6% from a year ago, with wind and solar still expanding."
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T05:33:01+09:00",
+  "source": "TechCrunch",
+  "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+  "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+  "excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T04:41:10+09:00",
+  "source": "TechCrunch",
+  "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+  "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+  "excerpt": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds."
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T04:35:02+09:00",
+  "source": "Ars Technica",
+  "title": "Scientists turned fish cells into lasers",
+  "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+  "excerpt": "No word on whether the fish were ill-tempered, before or after the lasers."
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T02:16:06+09:00",
+  "source": "The Verge",
+  "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+  "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+  "excerpt": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once…"
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T02:05:07+09:00",
+  "source": "Ars Technica",
+  "title": "Why zombie-ant corpses linger longer",
+  "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+  "excerpt": "Infected ant cadavers lasted months longer than other infected arthropod remains."
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T00:46:39+09:00",
+  "source": "The Verge",
+  "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+  "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+  "excerpt": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer…"
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T00:13:10+09:00",
+  "source": "The Verge",
+  "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+  "excerpt": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on…"
+ },
+ {
+  "date": "2026-12-29",
+  "published": "2026-12-29T00:13:05+09:00",
+  "source": "Ars Technica",
+  "title": "Big scientific publisher down for five days due to cybersecurity incident",
+  "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+  "excerpt": "So far, no details on what's gone wrong, or schedule for restoring access."
+ },
+ {
+  "date": "2026-12-28",
+  "published": "2026-12-28T23:00:34+09:00",
+  "source": "Ars Technica",
+  "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+  "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+  "excerpt": "Awareness of predators seems to spread like a contagion through gaze networks."
+ },
+ {
+  "date": "2026-12-28",
+  "published": "2026-12-28T23:00:00+09:00",
+  "source": "The Verge",
+  "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+  "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+  "excerpt": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control…"
+ },
+ {
+  "date": "2026-12-28",
+  "published": "2026-12-28T22:00:00+09:00",
+  "source": "The Verge",
+  "title": "I’m ready to hand my inbox over to AI",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+  "excerpt": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up.…"
+ },
+ {
   "date": "2026-12-28",
   "published": "2026-12-28T10:30:00+09:00",
   "source": "Engadget",
