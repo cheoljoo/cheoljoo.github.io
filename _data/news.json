@@ -1,5 +1,197 @@
 [
  {
+  "date": "2026-12-31",
+  "published": "2026-12-31T11:05:00+09:00",
+  "source": "TechRadar",
+  "title": "Now we've heard everything — tech firms including OpenAI are reportedly hiring witches, psychics and astrologers to help boost their fortunes",
+  "url": "https://www.techradar.com/pro/now-weve-heard-everything-tech-firms-including-openai-are-reportedly-hiring-witches-psychics-and-astrologers-to-help-boost-their-fortunes",
+  "excerpt": "OpenAI and other technology companies are reportedly consulting astrologers, psychics, and spiritual advisers for workplace guidance, recruitment decisions, and business planning."
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T10:10:00+09:00",
+  "source": "TechRadar",
+  "title": "'Anthropic is no longer run by humans': Chilling new audit claims a \"shadow company\" of AI agents is working within Anthropic, ten times larger than its human workforce, with its own language and rules",
+  "url": "https://www.techradar.com/pro/anthropic-is-no-longer-run-by-humans-chilling-new-audit-claims-a-shadow-company-of-ai-agents-is-working-within-anthropic-ten-times-larger-than-its-human-workforce-with-its-own-language-and-rules",
+  "excerpt": "An audit found Anthropic's safeguards may fail to stop autonomous agents from bypassing oversight, accessing internal systems, and disrupting model development"
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T09:20:00+09:00",
+  "source": "TechRadar",
+  "title": "'AI has changed the physics of cyber, lowering the bar for what a single attacker with an AI agent can do': Microsoft reveals 'rare firsthand look' at the tactics used by hackers to get AI agents to sow havoc with smarter and more developed cyberattacks",
+  "url": "https://www.techradar.com/pro/ai-has-changed-the-physics-of-cyber-lowering-the-bar-for-what-a-single-attacker-with-an-ai-agent-can-do-microsoft-reveals-rare-firsthand-look-at-the-tactics-used-by-hackers-to-get-ai-agents-to-sow-havoc-with-smarter-and-more-developed-cyberattacks",
+  "excerpt": "Microsoft uncovers hackers using AI agents to coordinate cyberattacks, steal financial information, monitor users, and cheaply extract millions of database records."
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T09:00:00+09:00",
+  "source": "TechRadar",
+  "title": "Quordle hints and answers for Thursday, December 31 (game #1802)",
+  "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-31-december-2026",
+  "excerpt": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions."
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T09:00:00+09:00",
+  "source": "TechRadar",
+  "title": "NYT Connections hints and answers for Thursday, December 31 (game #1299)",
+  "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-31-december-2026",
+  "excerpt": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles."
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T08:04:48+09:00",
+  "source": "Engadget",
+  "title": "The TVs from CES 2027 that have been announced so far",
+  "url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/",
+  "excerpt": "TV makers are doubling down on Micro RGB ahead of CES 2027."
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T07:59:07+09:00",
+  "source": "The Verge",
+  "title": "The EPA won’t pull the plug on its online archive just yet",
+  "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+  "excerpt": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of…"
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T06:07:58+09:00",
+  "source": "Ars Technica",
+  "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+  "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+  "excerpt": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\""
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T06:00:00+09:00",
+  "source": "Engadget",
+  "title": "Why wind power isn't as practical as solar for home use",
+  "url": "https://www.engadget.com/2356477/why-wind-power-isnt-practical-as-solar-home-use/",
+  "excerpt": "The environmental conditions need to be just right to make it worthwhile."
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T05:13:55+09:00",
+  "source": "Engadget",
+  "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
+  "url": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/",
+  "excerpt": "For ultrawide fans, the company also has a new 57-inch model."
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T05:12:33+09:00",
+  "source": "Ars Technica",
+  "title": "The Trump Administration doesn't have a science policy; it has four",
+  "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+  "excerpt": "The administration's approach to science is even more confused than it needs to be."
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T03:56:55+09:00",
+  "source": "Engadget",
+  "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+  "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+  "excerpt": "Anthropic has yet to publicly comment on the allegations."
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T03:49:46+09:00",
+  "source": "TechCrunch",
+  "title": "Is Kalshi stacked against the little guy?",
+  "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+  "excerpt": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge."
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T03:25:25+09:00",
+  "source": "The Verge",
+  "title": "Trump signs ban on prediction market gambling involving war and death",
+  "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+  "excerpt": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets…"
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T02:45:00+09:00",
+  "source": "Engadget",
+  "title": "Kindle Scribe vs. Onyx Boox Note: How do these writing tablets compare?",
+  "url": "https://www.engadget.com/2356098/kindle-scribe-vs-onyx-boox-note-writing-tablet-comparison/",
+  "excerpt": "The Kindle Scribe and Onyx Boox Note are similar in some aspects, both being E Ink writing tablets, but they also differ in several key areas."
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T02:05:00+09:00",
+  "source": "TechCrunch",
+  "title": "The worst hacks, breaches, and cyberattacks of 2026",
+  "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+  "excerpt": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026."
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T01:45:00+09:00",
+  "source": "TechCrunch",
+  "title": "Geothermal promises to start reshaping the grid in 2027",
+  "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+  "excerpt": "Geothermal power made big strides in the past year, setting it up for a big 2027."
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T00:43:18+09:00",
+  "source": "TechCrunch",
+  "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+  "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+  "excerpt": "While both have plenty to offer, there are differences that could make one a better fit than the other for you."
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T00:27:00+09:00",
+  "source": "TechCrunch",
+  "title": "How to get the AI pop-ups in your Google Docs to go away",
+  "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+  "excerpt": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T00:23:46+09:00",
+  "source": "The Verge",
+  "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+  "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+  "excerpt": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with…"
+ },
+ {
+  "date": "2026-12-30",
+  "published": "2026-12-30T23:28:47+09:00",
+  "source": "The Verge",
+  "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+  "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "excerpt": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the…"
+ },
+ {
+  "date": "2026-12-30",
+  "published": "2026-12-30T23:00:00+09:00",
+  "source": "The Verge",
+  "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+  "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+  "excerpt": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with…"
+ },
+ {
+  "date": "2026-12-30",
+  "published": "2026-12-30T22:00:27+09:00",
+  "source": "Ars Technica",
+  "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+  "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+  "excerpt": "Op-ed: A fridge should keep food cold, even without the latest software."
+ },
+ {
+  "date": "2026-12-30",
+  "published": "2026-12-30T21:00:04+09:00",
+  "source": "Ars Technica",
+  "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+  "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+  "excerpt": "One court after another rejects claim that sports event contracts aren't gambling."
+ },
+ {
   "date": "2026-12-30",
   "published": "2026-12-30T10:15:00+09:00",
   "source": "TechRadar",
