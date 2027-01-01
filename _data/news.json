@@ -1,5 +1,173 @@
 [
  {
+  "date": "2027-01-01",
+  "published": "2027-01-01T11:10:00+09:00",
+  "source": "TechRadar",
+  "title": "'Let’s just kill them’: How an Intel engineer helped make AMD’s older Ryzen chips faster on Linux",
+  "url": "https://www.techradar.com/pro/lets-just-kill-them-how-an-intel-engineer-helped-make-amds-older-ryzen-chips-faster-on-linux",
+  "excerpt": "Got a Ryzen chip from Zen 1 to Zen 4? Linux 7.5 will free up memory as much as 8% faster by removing code rather than adding to it."
+ },
+ {
+  "date": "2027-01-01",
+  "published": "2027-01-01T11:00:00+09:00",
+  "source": "TechRadar",
+  "title": "Waze has hidden codes that you can use to tweak parts of the app",
+  "url": "https://www.techradar.com/computing/websites-apps/waze-has-hidden-codes-that-you-can-use-to-tweak-parts-of-the-app-including-a-live-gps-coordinate-overlay",
+  "excerpt": "It's not particularly well known about, but Waze supports a variety of hidden codes you can plug into the app."
+ },
+ {
+  "date": "2027-01-01",
+  "published": "2027-01-01T10:10:00+09:00",
+  "source": "TechRadar",
+  "title": "Nvidia app accused of rescanning and rewriting a single 5MB file 30,000 times — but why?",
+  "url": "https://www.techradar.com/pro/nvidia-app-accused-of-rescanning-and-rewriting-a-single-5mb-file-30-000-times-but-why",
+  "excerpt": "One screenshot, 30,000 rewrites: a bug in the Nvidia app may explain why your PC's fans go wild at startup."
+ },
+ {
+  "date": "2027-01-01",
+  "published": "2027-01-01T09:27:13+09:00",
+  "source": "TechCrunch",
+  "title": "The government squeezes in one more startup stake before 2027",
+  "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+  "excerpt": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too."
+ },
+ {
+  "date": "2027-01-01",
+  "published": "2027-01-01T09:20:00+09:00",
+  "source": "TechRadar",
+  "title": "Google DeepMind builds new machine learning models it says could help grid operators relieve power congestion",
+  "url": "https://www.techradar.com/pro/google-deepmind-builds-new-machine-learning-models-it-says-could-help-grid-operators-relieve-power-congestion",
+  "excerpt": "Google DeepMind developed two AI systems that could reduce electricity grid congestion by identifying equipment adjustments faster than conventional optimization software."
+ },
+ {
+  "date": "2027-01-01",
+  "published": "2027-01-01T09:00:00+09:00",
+  "source": "TechRadar",
+  "title": "Quordle hints and answers for Friday, January 1 (game #1803)",
+  "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-1-january-2027",
+  "excerpt": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions."
+ },
+ {
+  "date": "2027-01-01",
+  "published": "2027-01-01T06:00:00+09:00",
+  "source": "Engadget",
+  "title": "Are Googlebooks powerful enough to replace your daily laptop?",
+  "url": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
+  "excerpt": "Googlebooks launched with much fanfare in late 2026, but are these Android-based laptops really ready to replace your Windows laptop or MacBook?"
+ },
+ {
+  "date": "2027-01-01",
+  "published": "2027-01-01T04:27:58+09:00",
+  "source": "TechCrunch",
+  "title": "AI is coming up with math that even experts find strange",
+  "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+  "excerpt": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+ },
+ {
+  "date": "2027-01-01",
+  "published": "2027-01-01T04:24:54+09:00",
+  "source": "The Verge",
+  "title": "What made California storms bad enough to postpone the Rose Parade",
+  "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+  "excerpt": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts…"
+ },
+ {
+  "date": "2027-01-01",
+  "published": "2027-01-01T03:30:00+09:00",
+  "source": "TechCrunch",
+  "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+  "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+  "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+ },
+ {
+  "date": "2027-01-01",
+  "published": "2027-01-01T03:13:23+09:00",
+  "source": "TechCrunch",
+  "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+  "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+  "excerpt": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one."
+ },
+ {
+  "date": "2027-01-01",
+  "published": "2027-01-01T02:45:00+09:00",
+  "source": "Engadget",
+  "title": "5 free diagnostic apps any PC owner can use",
+  "url": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use/",
+  "excerpt": "Our PCs don't provide much information about what's going on behind the scenes, which is why diagnostic apps are so useful - especially when they're free."
+ },
+ {
+  "date": "2027-01-01",
+  "published": "2027-01-01T01:10:00+09:00",
+  "source": "TechCrunch",
+  "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+  "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+  "excerpt": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants."
+ },
+ {
+  "date": "2027-01-01",
+  "published": "2027-01-01T00:45:00+09:00",
+  "source": "Engadget",
+  "title": "This Hollywood actress helped pave the way for Wi-Fi and Bluetooth",
+  "url": "https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth/",
+  "excerpt": "Wireless communication as we know it owes a lot to this Hollywood actress and the patent she filed during the early years of WWII. Here's the story."
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T22:15:00+09:00",
+  "source": "Engadget",
+  "title": "Every browser has to add this privacy switch in 2027",
+  "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+  "excerpt": "A new law requires that all major internet browsers in 2027 provide a privacy setting that they didn't have in the past. Here's how to turn it on."
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T22:00:55+09:00",
+  "source": "Ars Technica",
+  "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+  "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+  "excerpt": "Misidentified as fungus, humans apparently prepared them and stored them in the soil."
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T22:00:00+09:00",
+  "source": "The Verge",
+  "title": "2026: a year in art on The Verge",
+  "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+  "excerpt": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across…"
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T22:00:00+09:00",
+  "source": "Engadget",
+  "title": "Google picked the wrong year to try premium laptops again",
+  "url": "https://www.engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026/",
+  "excerpt": "The economic climate and the launch of the MacBook Neo made 2026 a terrible time to debut Googlebooks."
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T21:00:03+09:00",
+  "source": "Ars Technica",
+  "title": "The best cars Ars Technica drove in 2026",
+  "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+  "excerpt": "Here are the vehicles that pushed our buttons this year—in a good way."
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T21:00:00+09:00",
+  "source": "The Verge",
+  "title": "2026’s biggest power play",
+  "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+  "excerpt": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy…"
+ },
+ {
+  "date": "2026-12-31",
+  "published": "2026-12-31T21:00:00+09:00",
+  "source": "The Verge",
+  "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+  "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+  "excerpt": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its…"
+ },
+ {
   "date": "2026-12-31",
   "published": "2026-12-31T11:05:00+09:00",
   "source": "TechRadar",
@@ -1030,29 +1198,5 @@
   "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
   "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
   "excerpt": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a…"
- },
- {
-  "date": "2026-12-25",
-  "published": "2026-12-25T00:00:23+09:00",
-  "source": "Ars Technica",
-  "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-  "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-  "excerpt": "Watching Earth from spacecraft to understand what living planets look like."
- },
- {
-  "date": "2026-12-24",
-  "published": "2026-12-24T22:00:41+09:00",
-  "source": "Ars Technica",
-  "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-  "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-  "excerpt": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself."
- },
- {
-  "date": "2026-12-24",
-  "published": "2026-12-24T21:00:10+09:00",
-  "source": "Ars Technica",
-  "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-  "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-  "excerpt": "We're still waiting on 14 of the 20 things we thought might happen in 2026."
  }
 ]
