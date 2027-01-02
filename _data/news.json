@@ -1,5 +1,173 @@
 [
  {
+  "date": "2027-01-02",
+  "published": "2027-01-02T11:00:00+09:00",
+  "source": "TechRadar",
+  "title": "I ran 5K with superpowered knees thanks to this Iron Man-style DSNYS exoskeleton",
+  "url": "https://www.techradar.com/health-fitness/i-ran-5k-with-superpowered-knees-thanks-to-this-iron-man-style-dsnys-exoskeleton",
+  "excerpt": "Is it time to go fully bionic? I used electronic assistance to compensate for a bad knee."
+ },
+ {
+  "date": "2027-01-02",
+  "published": "2027-01-02T10:39:00+09:00",
+  "source": "Engadget",
+  "title": "Snap's $350 million settlement includes increased protections from online predators",
+  "url": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
+  "excerpt": "NC Attorney General Jeff Jackson provided more info on the various changes Snap will make for teen users."
+ },
+ {
+  "date": "2027-01-02",
+  "published": "2027-01-02T10:05:00+09:00",
+  "source": "TechRadar",
+  "title": "Cloudflare reveals AI hacking surge in 2026 saw it face a 3,000% jump in cyberattack response calls — and protect 1,400+ election-related websites during the US midterms, blocking more than 16.4 billion malicious requests",
+  "url": "https://www.techradar.com/pro/security/cloudflare-reveals-ai-hacking-surge-in-2026-saw-it-face-a-3-000-jump-in-cyberattack-response-calls",
+  "excerpt": "Cloudflare reports cyberattack assistance requests rose 3,000% as AI tools exploited overlooked websites, compromised logins and weaknesses in web applications."
+ },
+ {
+  "date": "2027-01-02",
+  "published": "2027-01-02T10:00:00+09:00",
+  "source": "TechRadar",
+  "title": "New year, brighter decor — these colorful appliances will help you shake off the January gloom",
+  "url": "https://www.techradar.com/home/small-appliances/january-feels-cold-and-dreary-so-here-are-the-most-eye-catching-colorful-appliances-to-brighten-up-your-home-and-beat-the-winter-blues",
+  "excerpt": "New Year, new hue"
+ },
+ {
+  "date": "2027-01-02",
+  "published": "2027-01-02T09:30:00+09:00",
+  "source": "TechRadar",
+  "title": "80 TPUs in a box of old Pixels: Google's recycled phone project still has to prove it can use them",
+  "url": "https://www.techradar.com/pro/80-tpus-in-a-box-of-old-pixels-googles-recycled-phone-project-still-has-to-prove-it-can-use-them",
+  "excerpt": "80 old Pixels, 640GB of RAM, one box, and a supplier who says Google requested it."
+ },
+ {
+  "date": "2027-01-02",
+  "published": "2027-01-02T09:00:00+09:00",
+  "source": "TechRadar",
+  "title": "NYT Connections hints and answers for Saturday, January 2 (game #1301)",
+  "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-2-january-2027",
+  "excerpt": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles."
+ },
+ {
+  "date": "2027-01-02",
+  "published": "2027-01-02T07:36:00+09:00",
+  "source": "Engadget",
+  "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+  "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+  "excerpt": "Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps."
+ },
+ {
+  "date": "2027-01-02",
+  "published": "2027-01-02T06:08:31+09:00",
+  "source": "The Verge",
+  "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "excerpt": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a…"
+ },
+ {
+  "date": "2027-01-02",
+  "published": "2027-01-02T04:01:50+09:00",
+  "source": "Ars Technica",
+  "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+  "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+  "excerpt": "Math describing a soap solution flowing past an obstacle matches quantum behavior."
+ },
+ {
+  "date": "2027-01-02",
+  "published": "2027-01-02T03:03:32+09:00",
+  "source": "The Verge",
+  "title": "Google raises Pixel 11 prices by up to $350",
+  "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+  "excerpt": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro…"
+ },
+ {
+  "date": "2027-01-02",
+  "published": "2027-01-02T03:00:00+09:00",
+  "source": "TechCrunch",
+  "title": "How to regain control of your feed if you’re sticking with social media",
+  "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+  "excerpt": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for…"
+ },
+ {
+  "date": "2027-01-02",
+  "published": "2027-01-02T02:01:02+09:00",
+  "source": "Ars Technica",
+  "title": "Bacterial debris can reset cells' internal clocks",
+  "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+  "excerpt": "Different cells respond differently, and we don't know what mediates the effect."
+ },
+ {
+  "date": "2027-01-02",
+  "published": "2027-01-02T02:00:00+09:00",
+  "source": "TechCrunch",
+  "title": "SPACs are back, and robot makers are lining up to use them",
+  "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+  "excerpt": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026."
+ },
+ {
+  "date": "2027-01-02",
+  "published": "2027-01-02T01:56:47+09:00",
+  "source": "The Verge",
+  "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+  "excerpt": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that…"
+ },
+ {
+  "date": "2027-01-02",
+  "published": "2027-01-02T01:50:29+09:00",
+  "source": "Engadget",
+  "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+  "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+  "excerpt": "The breach was discovered on December 15."
+ },
+ {
+  "date": "2027-01-02",
+  "published": "2027-01-02T01:21:15+09:00",
+  "source": "Ars Technica",
+  "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+  "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+  "excerpt": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s"
+ },
+ {
+  "date": "2027-01-01",
+  "published": "2027-01-01T23:11:07+09:00",
+  "source": "Ars Technica",
+  "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+  "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+  "excerpt": "\"I had a vision. I saw gods, wars, and the dark side.\""
+ },
+ {
+  "date": "2027-01-01",
+  "published": "2027-01-01T23:00:00+09:00",
+  "source": "The Verge",
+  "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+  "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+  "excerpt": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from…"
+ },
+ {
+  "date": "2027-01-01",
+  "published": "2027-01-01T22:00:00+09:00",
+  "source": "Ars Technica",
+  "title": "Strange prehistoric squid was the chunkiest of its kind",
+  "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+  "excerpt": "A \"relict branch\" of the squid family tree bulked up in a new environment."
+ },
+ {
+  "date": "2027-01-01",
+  "published": "2027-01-01T22:00:00+09:00",
+  "source": "The Verge",
+  "title": "Meet the new tech laws of 2027",
+  "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+  "excerpt": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include…"
+ },
+ {
+  "date": "2027-01-01",
+  "published": "2027-01-01T12:39:33+09:00",
+  "source": "Engadget",
+  "title": "FCC grants second approval for an orbital AI data center",
+  "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+  "excerpt": "The company, which received the FCC's second approval for an AI data center, got permission to launch 88,000 satellites."
+ },
+ {
   "date": "2027-01-01",
   "published": "2027-01-01T11:10:00+09:00",
   "source": "TechRadar",
@@ -1030,173 +1198,5 @@
   "title": "I’ve found the 18 best Apple Boxing Day deals in Australia — save up to 40% on iPhones, AirPods, Apple Watches and more",
   "url": "https://www.techradar.com/seasonal-sales/best-apple-boxing-day-deals-au",
   "excerpt": "Boxing Day is officially here, and I've found lots of great deals on Apple devices like iPhones, AirPods, Apple Watches, Macs, iPads and many more, with prices starting at AU$37."
- },
- {
-  "date": "2026-12-26",
-  "published": "2026-12-26T10:15:55+09:00",
-  "source": "TechRadar",
-  "title": "The Garmin Boxing Day deals are strong at Amazon AU — save up to 46% on watches, dash cams and GPS units",
-  "url": "https://www.techradar.com/seasonal-sales/the-garmin-boxing-day-deals-are-strong-at-amazon-au-save-up-to-46-percent-on-watches-dash-cams-and-gps-units",
-  "excerpt": "If you’re looking to upgrade your smartwatch or your car accessories like dash cams and standalone GPS units heading into the new year, these Garmin deals might be right up your alley, with prices…"
- },
- {
-  "date": "2026-12-26",
-  "published": "2026-12-26T10:05:00+09:00",
-  "source": "TechRadar",
-  "title": "'Our brains don’t need data centers to generate language, so what’s stopping us from using language models that could assist you all day on a single battery charge? Experts build a new LLM that uses 96% less energy",
-  "url": "https://www.techradar.com/pro/our-brains-dont-need-data-centers-to-generate-language-so-whats-stopping-us-from-using-language-models-that-could-assist-you-all-day-on-a-single-battery-charge-experts-build-a-new-llm-which-uses-96-less-energy-could-this-be-the-silver-bullet-for-ai-power-issues",
-  "excerpt": "University of California researchers developed a language model that uses over 96% less energy during testing while achieving accuracy close to conventional alternatives"
- },
- {
-  "date": "2026-12-26",
-  "published": "2026-12-26T09:42:37+09:00",
-  "source": "TechRadar",
-  "title": "Dreame's Aussie Boxing Day sale has landed — nab up to 76% off robot vacuums, steam cleaners, purifiers, hairdryers and so much more",
-  "url": "https://www.techradar.com/seasonal-sales/dreame-boxing-day-au",
-  "excerpt": "Dreame has discounted a range of its home appliances for Boxing Day, now up to 76% off."
- },
- {
-  "date": "2026-12-26",
-  "published": "2026-12-26T09:19:26+09:00",
-  "source": "TechRadar",
-  "title": "Wake up to better coffee in 2027 – I’ve found 8 compelling Boxing Day espresso machine deals from Ninja, Breville, De’Longhi and Philips",
-  "url": "https://www.techradar.com/home/coffee-machines/wake-up-to-better-coffee-in-2027-ive-found-8-compelling-boxing-day-espresso-machine-deals-from-ninja-breville-delonghi-and-philips",
-  "excerpt": "From hands-on espresso machines to one-touch wonders, I’ve handpicked eight post-Christmas coffee machine deals to suit a range of tastes and budgets."
- },
- {
-  "date": "2026-12-26",
-  "published": "2026-12-26T08:45:00+09:00",
-  "source": "TechCrunch",
-  "title": "A look back at the European unicorns of 2026",
-  "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-  "excerpt": "57 new unicorns were born out of Europe in 2026 — more than one a week."
- },
- {
-  "date": "2026-12-26",
-  "published": "2026-12-26T08:25:29+09:00",
-  "source": "TechCrunch",
-  "title": "2026 was the year AI pace-quitting became a thing",
-  "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-  "excerpt": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence…"
- },
- {
-  "date": "2026-12-26",
-  "published": "2026-12-26T06:00:00+09:00",
-  "source": "Engadget",
-  "title": "Your next set of power tools may include Bluetooth — here's why",
-  "url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
-  "excerpt": "Bluetooth power tools have some legitimate perks, but not everyone needs to purchase them."
- },
- {
-  "date": "2026-12-26",
-  "published": "2026-12-26T02:45:00+09:00",
-  "source": "Engadget",
-  "title": "Here's how much AppleCare cost in 2020 vs. 2026",
-  "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
-  "excerpt": "AppleCare plans have turned from a one-time purchase into a subscription, and covering a Pro iPhone now costs about 50 percent more."
- },
- {
-  "date": "2026-12-26",
-  "published": "2026-12-26T00:45:00+09:00",
-  "source": "Engadget",
-  "title": "Common reasons your iPhone battery can drain while charging",
-  "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
-  "excerpt": "You wouldn't expect your iPhone to lose power while plugged in, but it can happen when charging conditions aren't right."
- },
- {
-  "date": "2026-12-25",
-  "published": "2026-12-25T22:15:00+09:00",
-  "source": "Engadget",
-  "title": "5 ways Apple's accessibility features have updated with iOS 27",
-  "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
-  "excerpt": "Apple was already strong when it came to accessibility features that make life easier for persons with disabilities. iOS 27 is using AI to supercharge it."
- },
- {
-  "date": "2026-12-25",
-  "published": "2026-12-25T22:00:00+09:00",
-  "source": "The Verge",
-  "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-  "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-  "excerpt": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends,…"
- },
- {
-  "date": "2026-12-25",
-  "published": "2026-12-25T21:00:00+09:00",
-  "source": "The Verge",
-  "title": "Jensen Huang and the dark side of the founder myth",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-  "excerpt": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself…"
- },
- {
-  "date": "2026-12-25",
-  "published": "2026-12-25T21:00:00+09:00",
-  "source": "The Verge",
-  "title": "Volkswagen is the canary in China’s automotive coal mine",
-  "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-  "excerpt": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned…"
- },
- {
-  "date": "2026-12-25",
-  "published": "2026-12-25T20:02:53+09:00",
-  "source": "Engadget",
-  "title": "X's free users can now post long-form articles",
-  "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
-  "excerpt": "X has made long posts accessible to its free users. The feature used to be limited to paying subscribers."
- },
- {
-  "date": "2026-12-25",
-  "published": "2026-12-25T20:00:28+09:00",
-  "source": "Ars Technica",
-  "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-  "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-  "excerpt": "This holiday season, give the gift of repairability."
- },
- {
-  "date": "2026-12-25",
-  "published": "2026-12-25T07:32:42+09:00",
-  "source": "TechCrunch",
-  "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-  "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-  "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
- },
- {
-  "date": "2026-12-25",
-  "published": "2026-12-25T03:44:38+09:00",
-  "source": "Ars Technica",
-  "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-  "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-  "excerpt": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs"
- },
- {
-  "date": "2026-12-25",
-  "published": "2026-12-25T03:00:00+09:00",
-  "source": "The Verge",
-  "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-  "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic…"
- },
- {
-  "date": "2026-12-25",
-  "published": "2026-12-25T01:38:02+09:00",
-  "source": "TechCrunch",
-  "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-  "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-  "excerpt": "Maven Pet turns your pet's collar into a Fitbit with a chatbot."
- },
- {
-  "date": "2026-12-25",
-  "published": "2026-12-25T01:01:28+09:00",
-  "source": "TechCrunch",
-  "title": "Why tech made us feel insane this year",
-  "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-  "excerpt": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
- },
- {
-  "date": "2026-12-25",
-  "published": "2026-12-25T00:30:00+09:00",
-  "source": "The Verge",
-  "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-  "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-  "excerpt": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a…"
  }
 ]
